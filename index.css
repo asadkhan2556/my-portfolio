@@ -1,0 +1,122 @@
+*{margin: 0vh;
+padding: 0vh;}
+body{
+    justify-content: space-around;
+    background: linear-gradient(135deg,#020617,#0f172a,#1e293b,#f97316);
+    min-height: 100vh;
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+    color: #121212;
+    overflow-x: hidden;
+    overflow-y: scroll;
+
+
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+@keyframes gradientMove {
+    0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+    
+}
+#ma{margin-bottom: 10px;
+    text-align: center;
+}
+
+
+
+
+
+header{
+    width: 97%;
+    display: flex;
+    
+justify-content: space-between;
+padding: 1.5vh 3vh;
+background: linear-gradient(90deg, #0f172a,#1e293b);
+position: fixed;
+top: 0;
+backdrop-filter: blur(1vh);
+border-bottom: 1px solid rgba(255,255,255,0.1);
+box-shadow: 0 4px 20px rgba(0,0,0,0.3);}
+
+h2{color: #f97316;}
+
+
+nav a {text-decoration: none;
+margin: 0 1.5vh;
+color: #e2e8f0;
+
+font-weight: 700;
+position: relative;}
+nav a:hover{
+    color:#38bdf8;
+}
+.as{
+    
+    
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10rem;
+    font-size: 30px;
+margin-left: 10px;
+    border-radius: 50rem;
+    font-weight: 900;
+color: #ffffff;}
+
+
+.img{object-fit: cover;
+width: 350px;
+height: 350px;
+border: 20px;
+
+box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+
+
+
+}
+.img:hover{transform: scale(1.05);
+transition: 1.5s ease-out;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+
+button{margin-left: 50%;
+margin-top: 10px;
+padding: 10px 20px;
+border-radius: 8px;
+cursor: pointer;
+font-weight: bold;
+background-color: #ffd700;
+}
+
+/* .img::before{content: "";
+position: absolute;
+inset: -5px; */
+
+
+/* background: linear-gradient(0deg,red,yellow,blue,red);
+animation: spin 4s linear infinite;
+z-index: -1;} */
+
+/* .img::after{
+    content: "";
+    position: absolute;
+inset: 5px;
+background: #111;
+z-index: -1;} */
+
+#rd{display: flex;
+justify-content: space-between;}
+
+.sr{
+    display: flex;
+    font-size: 32px;
+    color: #e2e8f0;
+    font-weight: 600;
+    border-radius: 10px;
+}
+h2{text-align: center;}
+
+    

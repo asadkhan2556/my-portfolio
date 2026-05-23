@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+
+    body{
+    justify-content: space-around;
+    background: linear-gradient(135deg,#020617,#0f172a,#1e293b,#b44646);
+    min-height: 100vh;
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+    color: #fcfbfb;
+    overflow-x: hidden;
+    overflow-y: scroll;
+
+    font-family: "Roboto Condensed", sans-serif;
+}
+@keyframes gradientMove {
+    0%{background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+
+    
+}
+.container{
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+h2{
+    font-size: 2.5rem;
+    color: #f30418f3;
+    margin-bottom: 3px solid #007acc;
+    padding-bottom: 10px;
+    display: inline-block;
+    
+}
+section{
+
+padding:100px 10%;
+
+}
+
+
+h2{
+
+margin-bottom:40px;
+font-size:40px;
+
+}
+
+h3{
+    font-size: 1.05rem;
+    color: #8f1616;
+    margin-top: 30px;
+    margin-bottom: 15px;
+
+}
+
+p{
+    font-size: 1.05grem;
+    color: ivory;
+    margin-bottom: 15px;
+    text-align: justify;
+    font: weight 400px;
+}
+
+ul{
+    list-style-type: none;
+    margin-bottom: 20px;
+}
+
+li{
+    font-size: 1.05;
+    color: #ece5e5;
+    padding: 8px 0;
+    position: relative;
+    padding-left: 25px;
+    font-weight: bold;
+
+}
+li::before{
+    content: attr();
+    position: absolute;
+    left: 0;
+    color: #007acc;
+}
+body{
+    padding: 20px 10px;
+
+}
+h2{
+    font-size: 2rem;
+
+}

@@ -1,0 +1,64 @@
+body{
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+    padding: 50px;
+}
+h1{
+    color: yellow;
+}
+.skill-list{list-style: none;
+    padding: 0;
+
+}
+.skill-list li{
+    background-color: #333;
+    margin: 10px 0;
+    border-left: 5px solid yellow;
+    
+}
+
+h2{
+
+margin-bottom:40px;
+font-size:40px;
+
+}
+
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(150px,1fr));
+
+gap:20px;
+
+}
+
+
+.card{
+
+background:
+rgba(255,255,255,.05);
+
+padding:40px;
+
+text-align:center;
+
+border-radius:20px;
+
+backdrop-filter:blur(10px);
+
+transition:.4s;
+
+}
+
+
+.card:hover{
+
+transform:
+translateY(-10px);
+
+}

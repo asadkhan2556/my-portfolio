@@ -1,0 +1,19 @@
+body{
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+    padding: 50px;
+}
+h1{
+    color: yellow;
+}
+.skill-list{list-style: none;
+    padding: 0;
+
+}
+.skill-list li{
+    background-color: #333;
+    margin: 10px 0;
+    border-left: 5px solid yellow;
+    
+}
